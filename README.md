@@ -48,7 +48,7 @@ This repository is created to:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/python-notes-programs.git
+   git clone https://github.com/Suleman-814/python.git
    ```
 
 2. Open the notes (`.txt`) to learn the concepts.
