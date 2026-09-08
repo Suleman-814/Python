@@ -78,8 +78,8 @@ Basic Python Syntax Examples
 
 Tools I Use
 
-- Code editor: VS Code or IDLE or Pycharm
-- Python version: Python 3.12.4
+- Code editor: VS Code or IDLE or Pycharm or Online compiler
+- Python version: Python 3.12.4 (or latest)
   [To check python version you can use command: python --version]
 
 
