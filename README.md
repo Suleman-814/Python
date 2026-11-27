@@ -87,9 +87,6 @@ This repository is created to:
 
 Suggestions and improvements are welcome. Feel free to fork this repository and contribute.
 
-## ⭐ Support
-
-If you find this repository useful, consider giving it a **⭐ Star** on GitHub.
 
 ---
 
